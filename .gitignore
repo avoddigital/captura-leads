@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+exports/*.csv
+.env
+.DS_Store
+.agent/
+.gemini/
+.idea/
+.vscode/
+node_modules/
